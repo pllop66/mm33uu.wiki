@@ -1,7 +1,9 @@
 #EXTM3U
+
 #   EU | SPAIN SPORTS
 #EXTINF:-1 tvg-id="vamos.es" tvg-name="ES| M+ #VAMOS FHD" tvg-logo="https://lo1.in/sp/vamhd.png" group-title="EU | SPAIN SPORTS FHD",ES| M+ #VAMOS FHD
 http://hzkkruy.mtop5.xyz:80/2245935531/0088925281/165882
+
 #EXTINF:-1 tvg-id="dazn1.es" tvg-name="ES| DAZN 1 ESPAÑA FHD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="EU | SPAIN SPORTS FHD",ES| DAZN 1 ESPAÑA FHD
 http://hzkkruy.mtop5.xyz:80/2245935531/0088925281/360194
 #EXTINF:-1 tvg-id="dazn2.es" tvg-name="ES| DAZN 2 ESPAÑA FHD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="EU | SPAIN SPORTS FHD",ES| DAZN 2 ESPAÑA FHD
